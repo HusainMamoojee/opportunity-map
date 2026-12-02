@@ -1,6 +1,39 @@
 [
     {
         "id": 1,
+        "title": "South African Police Service (SAPS): Graduate Internships 2027",
+        "company": "South African Police Service (SAPS)",
+        "type": "INTERNSHIP",
+        "location": "South Africa",
+        "lng": 28.0473,
+        "lat": -26.2041,
+        "tag": "NEW",
+        "sector": "All Fields"
+    },
+    {
+        "id": 2,
+        "title": "ABSA: Unemployed Youth Learnerships - Microinsurance Sales Consultant",
+        "company": "ABSA",
+        "type": "LEARNERSHIP",
+        "location": "South Africa",
+        "lng": 28.0473,
+        "lat": -26.2041,
+        "tag": "NEW",
+        "sector": "All Fields"
+    },
+    {
+        "id": 3,
+        "title": "MTN Fintech Internship Programme 2027",
+        "company": "MTN Fintech",
+        "type": "INTERNSHIP",
+        "location": "South Africa",
+        "lng": 28.0473,
+        "lat": -26.2041,
+        "tag": "NEW",
+        "sector": "All Fields"
+    },
+    {
+        "id": 4,
         "title": "Limpopo Department of Education: Internships 2027",
         "company": "Limpopo Department of Education",
         "type": "INTERNSHIP",
@@ -11,7 +44,7 @@
         "sector": "All Fields"
     },
     {
-        "id": 2,
+        "id": 5,
         "title": "Department of Small Business Development (DSBD): Internships 2027",
         "company": "Department of Small Business Development (DSBD)",
         "type": "INTERNSHIP",
@@ -22,43 +55,10 @@
         "sector": "All Fields"
     },
     {
-        "id": 3,
+        "id": 6,
         "title": "Guardrisk: Internship Programme 2027",
         "company": "Guardrisk",
         "type": "INTERNSHIP",
-        "location": "South Africa",
-        "lng": 28.0473,
-        "lat": -26.2041,
-        "tag": "NEW",
-        "sector": "All Fields"
-    },
-    {
-        "id": 4,
-        "title": "Zutari: Engineering Graduate Programme 2027",
-        "company": "Zutari",
-        "type": "GRADUATE",
-        "location": "South Africa",
-        "lng": 28.0473,
-        "lat": -26.2041,
-        "tag": "NEW",
-        "sector": "All Fields"
-    },
-    {
-        "id": 5,
-        "title": "Dis-Chem: Dispensary Support Learnerships 2026 / 2027",
-        "company": "Dis-Chem",
-        "type": "LEARNERSHIP",
-        "location": "South Africa",
-        "lng": 28.0473,
-        "lat": -26.2041,
-        "tag": "NEW",
-        "sector": "All Fields"
-    },
-    {
-        "id": 6,
-        "title": "Eskom: Electrical Apprenticeship Programme 2027",
-        "company": "Eskom",
-        "type": "GRADUATE",
         "location": "South Africa",
         "lng": 28.0473,
         "lat": -26.2041,
