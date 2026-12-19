@@ -1,6 +1,17 @@
 [
     {
         "id": 1,
+        "title": "Adcock Ingram: Internship Opportunities 2027",
+        "company": "Adcock Ingram",
+        "type": "INTERNSHIP",
+        "location": "South Africa",
+        "lng": 28.0473,
+        "lat": -26.2041,
+        "tag": "NEW",
+        "sector": "All Fields"
+    },
+    {
+        "id": 2,
         "title": "National Treasury: Internships 2027",
         "company": "National Treasury",
         "type": "INTERNSHIP",
@@ -11,7 +22,7 @@
         "sector": "All Fields"
     },
     {
-        "id": 2,
+        "id": 3,
         "title": "Siemens: Bid Administration Internships 2026 / 2027",
         "company": "Siemens",
         "type": "INTERNSHIP",
@@ -22,7 +33,7 @@
         "sector": "All Fields"
     },
     {
-        "id": 3,
+        "id": 4,
         "title": "South African Revenue Service (SARS): Graduate Talent Pool",
         "company": "South African Revenue Service (SARS)",
         "type": "GRADUATE",
@@ -33,32 +44,10 @@
         "sector": "All Fields"
     },
     {
-        "id": 4,
+        "id": 5,
         "title": "Eskom: Youth Employment Service (YES) Programme - Internships 2026 / 2027",
         "company": "Eskom",
         "type": "INTERNSHIP",
-        "location": "South Africa",
-        "lng": 28.0473,
-        "lat": -26.2041,
-        "tag": "NEW",
-        "sector": "All Fields"
-    },
-    {
-        "id": 5,
-        "title": "SA Government Internships 2026 / 2027",
-        "company": "SA Government",
-        "type": "INTERNSHIP",
-        "location": "South Africa",
-        "lng": 28.0473,
-        "lat": -26.2041,
-        "tag": "NEW",
-        "sector": "All Fields"
-    },
-    {
-        "id": 6,
-        "title": "Visa: Business Admin Services Learnerships 2026 / 2027",
-        "company": "Visa",
-        "type": "LEARNERSHIP",
         "location": "South Africa",
         "lng": 28.0473,
         "lat": -26.2041,
